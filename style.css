@@ -1,0 +1,354 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    ;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: rgba(0, 0, 0, .87);
+}
+
+nav {
+    padding: 12px;
+    display: flex;
+    justify-content: end;
+}
+
+nav div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+nav div a {
+    font-size: 8px;
+    font-weight: 500;
+    color: #000000DE;
+}
+
+#googleApp {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    place-items: center;
+    gap: 1px;
+    padding: 7px;
+    cursor: pointer
+}
+
+#googleApp:hover {
+    background-color: #d2d2d2;
+}
+
+#googleApp span {
+    background-color: #5f6368;
+    width: 2px;
+    height: 2px;
+    border-radius: 50%;
+}
+
+#profile {
+    padding: 2px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+#profile:hover {
+    background-color: #d2d2d2;
+}
+
+#profile img {
+    width: 20px;
+    height: 20px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+main .container {
+    margin-top: 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main div img {
+    width: 180px;
+    height: 80px;
+    object-fit: cover;
+}
+
+.search-bar {
+    margin: 10px 0 15px;
+    width: 290px;
+    border-radius: 25px;
+    background: #fff;
+    border: 1px solid #dadce0;
+    box-shadow: 0px 3px 10px 0px rgba(31, 31, 31, 0.08);
+    display: flex;
+    min-height: 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.search-bar:hover {
+    box-shadow: 0px 3px 10px 0px rgba(31, 31, 31, 0.20);
+}
+
+.search-bar i {
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.search-bar input {
+    outline: none;
+    border: none;
+    width: 100px;
+    height: 12px;
+}
+
+.ai-mode {
+    font-size: 8px;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    background-color: #f3f5f6;
+    padding: 6px 10px;
+    border-radius: 18px;
+    cursor: pointer;
+}
+
+.ai-mode i {
+    font-size: 6px;
+}
+
+.button-group button {
+    font-size: 10px;
+    background-color: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    border-radius: 8px;
+    color: #3c4043;
+    /* font-size: 14px; */
+    font-size: 8px;
+    font-weight: 500;
+    margin: 0 2px 6px;
+    padding: 0 8px;
+    height: 25px;
+    cursor: pointer;
+}
+
+.button-group {
+    margin-bottom: 20px;
+}
+
+.button-group button:hover {
+    border: 1px solid #d2d2d2;
+}
+
+main div p {
+    font-size: 8px;
+    font-weight: 500;
+    color: #3c4043;
+}
+
+main div p a {
+    color: #1A0DAB;
+}
+
+main div p a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    margin-top: auto;
+    font-size: 8px;
+    color: #1F1F1F;
+    background-color: #f2f2f2;
+}
+
+footer>div:first-child {
+    padding: 10px 15px;
+    border-bottom: 1px solid #dadce0;
+}
+
+footer>div:last-child {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 10px 0 15px;
+}
+
+footer>div:last-child div {
+    display: flex;
+    gap: 6px;
+}
+
+
+@media (min-width: 767px) {
+    nav div {
+        gap: 12px;
+    }
+
+    nav div a {
+        font-size: 12px;
+    }
+
+    #googleApp {
+        width: 30px;
+        height: 30px;
+    }
+
+    #googleApp span {
+        width: 3px;
+        height: 3px;
+    }
+
+    #profile img {
+        width: 30px;
+        height: 30px;
+    }
+
+    main .container {
+        margin-top: 100px;
+    }
+
+    main div img {
+        width: 280px;
+        height: 100px;
+    }
+
+    .search-bar {
+        margin: 20px 0 25px;
+        width: 580px;
+        min-height: 40px;
+        justify-content: space-between;
+        padding: 0 15px;
+    }
+
+    .search-bar i {
+        font-size: 15px;
+    }
+
+    .search-bar input {
+        width: 280px;
+        height: 50px;
+        font-size: 15px;
+    }
+
+    .ai-mode {
+        font-size: 12px;
+        gap: 4px;
+        padding: 10px 16px;
+        border-radius: 18px;
+    }
+
+    .ai-mode i {
+        font-size: 8px;
+    }
+
+    .button-group button {
+        font-size: 12px;
+        margin: 0 4px 10px;
+        padding: 10px 15px;
+        height: 50px;
+    }
+
+    main div p {
+        font-size: 12px;
+    }
+
+    footer {
+        font-size: 12px;
+    }
+
+    footer>div:first-child {
+        padding: 15px 30px;
+    }
+
+    footer>div:last-child {
+        display: flex;
+        justify-content: center;
+        gap: 170px;
+        padding: 15px 0 20px;
+    }
+
+    footer>div:last-child div {
+        gap: 10px;
+    }
+
+}
+
+@media (min-width: 1023px) {
+
+    nav div a {
+        font-size: 14px;
+    }
+
+    #googleApp {
+        width: 35px;
+        height: 35px;
+        padding: 6px;
+    }
+
+    #googleApp span {
+        width: 4px;
+        height: 4px;
+    }
+
+    #profile img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .search-bar {
+        width: 670px;
+    }
+
+    .search-bar input {
+        width: 340px;
+    }
+
+    .ai-mode {
+        font-size: 14px;
+    }
+
+    .ai-mode i {
+        font-size: 10px;
+    }
+
+    .button-group button {
+        font-size: 14px;
+    }
+
+    main div p {
+        font-size: 14px;
+    }
+
+    footer {
+        font-size: 14px;
+    }
+
+    footer>div:last-child {
+        display: flex;
+        justify-content: space-between;
+        padding: 15px 30px 20px;
+    }
+
+    footer>div:last-child div {
+        gap: 25px;
+    }
+}
